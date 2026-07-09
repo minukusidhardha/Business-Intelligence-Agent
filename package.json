@@ -1,0 +1,12 @@
+{
+  "name": "aurelia-banking-bi",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aurelia — Conversational Banking BI Agent",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "npm run dev",
+    "checks": "node scripts/run-python.js run_checks.py",
+    "smoke": "node scripts/run-python.js smoke_demo.py"
+  }
+}
